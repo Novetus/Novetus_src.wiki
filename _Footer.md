@@ -1,0 +1,1 @@
+![Novetus Logo](https://github.com/Bitl/Novetus_src/raw/master/Graphics/NOVETUS_small.png)
