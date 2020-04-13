@@ -1,0 +1,1 @@
+![Icon](https://github.com/Bitl/Novetus_src/blob/master/Graphics/N_small.png?raw=true)
